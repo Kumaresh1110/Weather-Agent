@@ -1,0 +1,10 @@
+[project]
+name = "weather-agent"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "bedrock-agentcore>=1.30.0",
+    "boto3>=1.45.6",
+    "mcp-proxy-for-aws>=2.0.1",
+    "strands-agents[gemini]>=1.70.0",
+]

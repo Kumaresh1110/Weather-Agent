@@ -1,0 +1,52 @@
+[
+  {
+    "name": "get_current_weather",
+    "description": "Get the live weather right now for a city",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "city": {
+          "type": "string",
+          "description": "City, optionally followed by a state or country, for example Chennai, India or Portland, OR"
+        }
+      },
+      "required": [
+        "city"
+      ]
+    }
+  },
+  {
+    "name": "get_forecast",
+    "description": "Get the daily weather forecast for a city for the next 1 to 7 days, starting today",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "city": {
+          "type": "string",
+          "description": "City, optionally followed by a state or country, for example Chennai, India or Portland, OR"
+        },
+        "days": {
+          "type": "integer",
+          "description": "Number of days, from 1 to 7. Default is 3."
+        }
+      },
+      "required": [
+        "city"
+      ]
+    }
+    },
+  {
+    "name": "get_air_quality",
+    "description": "Get the air quality right now for a city: US AQI, PM2.5 and PM10",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "city": {
+          "type": "string",
+          "description": "City, optionally followed by a state or country, for example Chennai, India or Portland, OR"
+        }
+      },
+      "required": ["city"]
+    }
+  }
+]

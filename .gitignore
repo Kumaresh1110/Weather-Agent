@@ -1,0 +1,8 @@
+settings.cmd
+*.env
+.venv/
+__pycache__/
+deployment_package/
+*.zip
+Account ID for Settings.cmd
+desktop.ini
