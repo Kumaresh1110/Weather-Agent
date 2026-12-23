@@ -1,6 +1,5 @@
 # Weather Agent on AWS
-
-An AI agent that answers questions about live weather, forecasts and air quality.
+I built and deployed a weather decision agent on Amazon Bedrock AgentCore. It runs as a Docker container on AgentCore Runtime, uses an Amazon Nova model, and reaches its tools through AgentCore Gateway and AWS Lambda. Fixed rules, not the AI, decide whether outdoor work can go ahead. It supports several industries, and keeps each customer's sites separate even if a question claims to be from someone else.
 
 ## How it works
 
