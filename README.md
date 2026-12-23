@@ -48,8 +48,6 @@ The agent works on my PC with the live Gateway and Lambda. The Docker image is i
 
 ## What I learned
 
-## What I learned
-
 - **AI agents:** I built an agent with Strands that chooses the right tool for each question and answers with live data.
 - **MCP and AgentCore Gateway:** I wrote my own air quality tool and added it through the Gateway. The agent could use it without any change to its own code.
 - **AWS Lambda:** I wrote and deployed a weather function. When I found that its logs didn't show why a call failed, I added error logging and confirmed it in CloudWatch.
